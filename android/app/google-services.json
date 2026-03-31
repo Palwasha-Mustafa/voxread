@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "240535216599",
+    "project_id": "voxread-56d4c",
+    "storage_bucket": "voxread-56d4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240535216599:android:b19cfdc162a514f06a2b92",
+        "android_client_info": {
+          "package_name": "com.example.voxread"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCf-y5Won3aUD_VbXM91Gb-fXu2J3Q_YnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240535216599:android:728152d8db3d5e886a2b92",
+        "android_client_info": {
+          "package_name": "com.palwasha.voxread"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCf-y5Won3aUD_VbXM91Gb-fXu2J3Q_YnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
